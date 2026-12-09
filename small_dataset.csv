@@ -1,0 +1,201 @@
+Person ID,Gender,Age,Occupation,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,BMI Category,Blood Pressure
+1,Male,27,Software Engineer,6.1,6,42,6,Overweight,126/83
+2,Male,28,Doctor,6.2,6,60,8,Normal,125/80
+3,Male,28,Doctor,6.2,6,60,8,Normal,125/80
+4,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90
+5,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90
+6,Male,28,Software Engineer,5.9,4,30,8,Obese,140/90
+7,Male,29,Teacher,6.3,6,40,7,Obese,140/90
+8,Male,29,Doctor,7.8,7,75,6,Normal,120/80
+9,Male,29,Doctor,7.8,7,75,6,Normal,120/80
+10,Male,29,Doctor,7.8,7,75,6,Normal,120/80
+11,Male,29,Doctor,6.1,6,30,8,Normal,120/80
+12,Male,29,Doctor,7.8,7,75,6,Normal,120/80
+13,Male,29,Doctor,6.1,6,30,8,Normal,120/80
+14,Male,29,Doctor,6.0,6,30,8,Normal,120/80
+15,Male,29,Doctor,6.0,6,30,8,Normal,120/80
+16,Male,29,Doctor,6.0,6,30,8,Normal,120/80
+17,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87
+18,Male,29,Doctor,6.0,6,30,8,Normal,120/80
+19,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87
+20,Male,30,Doctor,7.6,7,75,6,Normal,120/80
+21,Male,30,Doctor,7.7,7,75,6,Normal,120/80
+22,Male,30,Doctor,7.7,7,75,6,Normal,120/80
+23,Male,30,Doctor,7.7,7,75,6,Normal,120/80
+24,Male,30,Doctor,7.7,7,75,6,Normal,120/80
+25,Male,30,Doctor,7.8,7,75,6,Normal,120/80
+26,Male,30,Doctor,7.9,7,75,6,Normal,120/80
+27,Male,30,Doctor,7.8,7,75,6,Normal,120/80
+28,Male,30,Doctor,7.9,7,75,6,Normal,120/80
+29,Male,30,Doctor,7.9,7,75,6,Normal,120/80
+30,Male,30,Doctor,7.9,7,75,6,Normal,120/80
+31,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86
+32,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86
+33,Female,31,Nurse,7.9,8,75,4,Normal Weight,117/76
+34,Male,31,Doctor,6.1,6,30,8,Normal,125/80
+35,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+36,Male,31,Doctor,6.1,6,30,8,Normal,125/80
+37,Male,31,Doctor,6.1,6,30,8,Normal,125/80
+38,Male,31,Doctor,7.6,7,75,6,Normal,120/80
+39,Male,31,Doctor,7.6,7,75,6,Normal,120/80
+40,Male,31,Doctor,7.6,7,75,6,Normal,120/80
+41,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+42,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+43,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+44,Male,31,Doctor,7.8,7,75,6,Normal,120/80
+45,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+46,Male,31,Doctor,7.8,7,75,6,Normal,120/80
+47,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+48,Male,31,Doctor,7.8,7,75,6,Normal,120/80
+49,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+50,Male,31,Doctor,7.7,7,75,6,Normal,120/80
+51,Male,32,Engineer,7.5,8,45,3,Normal,120/80
+52,Male,32,Engineer,7.5,8,45,3,Normal,120/80
+53,Male,32,Doctor,6.0,6,30,8,Normal,125/80
+54,Male,32,Doctor,7.6,7,75,6,Normal,120/80
+55,Male,32,Doctor,6.0,6,30,8,Normal,125/80
+56,Male,32,Doctor,6.0,6,30,8,Normal,125/80
+57,Male,32,Doctor,7.7,7,75,6,Normal,120/80
+58,Male,32,Doctor,6.0,6,30,8,Normal,125/80
+59,Male,32,Doctor,6.0,6,30,8,Normal,125/80
+60,Male,32,Doctor,7.7,7,75,6,Normal,120/80
+61,Male,32,Doctor,6.0,6,30,8,Normal,125/80
+62,Male,32,Doctor,6.0,6,30,8,Normal,125/80
+63,Male,32,Doctor,6.2,6,30,8,Normal,125/80
+64,Male,32,Doctor,6.2,6,30,8,Normal,125/80
+65,Male,32,Doctor,6.2,6,30,8,Normal,125/80
+66,Male,32,Doctor,6.2,6,30,8,Normal,125/80
+67,Male,32,Accountant,7.2,8,50,6,Normal Weight,118/76
+68,Male,33,Doctor,6.0,6,30,8,Normal,125/80
+69,Female,33,Scientist,6.2,6,50,6,Overweight,128/85
+70,Female,33,Scientist,6.2,6,50,6,Overweight,128/85
+71,Male,33,Doctor,6.1,6,30,8,Normal,125/80
+72,Male,33,Doctor,6.1,6,30,8,Normal,125/80
+73,Male,33,Doctor,6.1,6,30,8,Normal,125/80
+74,Male,33,Doctor,6.1,6,30,8,Normal,125/80
+75,Male,33,Doctor,6.0,6,30,8,Normal,125/80
+76,Male,33,Doctor,6.0,6,30,8,Normal,125/80
+77,Male,33,Doctor,6.0,6,30,8,Normal,125/80
+78,Male,33,Doctor,6.0,6,30,8,Normal,125/80
+79,Male,33,Doctor,6.0,6,30,8,Normal,125/80
+80,Male,33,Doctor,6.0,6,30,8,Normal,125/80
+81,Female,34,Scientist,5.8,4,32,8,Overweight,131/86
+82,Female,34,Scientist,5.8,4,32,8,Overweight,131/86
+83,Male,35,Teacher,6.7,7,40,5,Overweight,128/84
+84,Male,35,Teacher,6.7,7,40,5,Overweight,128/84
+85,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80
+86,Female,35,Accountant,7.2,8,60,4,Normal,115/75
+87,Male,35,Engineer,7.2,8,60,4,Normal,125/80
+88,Male,35,Engineer,7.2,8,60,4,Normal,125/80
+89,Male,35,Engineer,7.3,8,60,4,Normal,125/80
+90,Male,35,Engineer,7.3,8,60,4,Normal,125/80
+91,Male,35,Engineer,7.3,8,60,4,Normal,125/80
+92,Male,35,Engineer,7.3,8,60,4,Normal,125/80
+93,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80
+94,Male,35,Lawyer,7.4,7,60,5,Obese,135/88
+95,Female,36,Accountant,7.2,8,60,4,Normal,115/75
+96,Female,36,Accountant,7.1,8,60,4,Normal,115/75
+97,Female,36,Accountant,7.2,8,60,4,Normal,115/75
+98,Female,36,Accountant,7.1,8,60,4,Normal,115/75
+99,Female,36,Teacher,7.1,8,60,4,Normal,115/75
+100,Female,36,Teacher,7.1,8,60,4,Normal,115/75
+101,Female,36,Teacher,7.2,8,60,4,Normal,115/75
+102,Female,36,Teacher,7.2,8,60,4,Normal,115/75
+103,Female,36,Teacher,7.2,8,60,4,Normal,115/75
+104,Male,36,Teacher,6.6,5,35,7,Overweight,129/84
+105,Female,36,Teacher,7.2,8,60,4,Normal,115/75
+106,Male,36,Teacher,6.6,5,35,7,Overweight,129/84
+107,Female,37,Nurse,6.1,6,42,6,Overweight,126/83
+108,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80
+109,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80
+110,Male,37,Lawyer,7.4,8,60,5,Normal,130/85
+111,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+112,Male,37,Lawyer,7.4,8,60,5,Normal,130/85
+113,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+114,Male,37,Lawyer,7.4,8,60,5,Normal,130/85
+115,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+116,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+117,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+118,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+119,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+120,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+121,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+122,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+123,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+124,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+125,Female,37,Accountant,7.2,8,60,4,Normal,115/75
+126,Female,37,Nurse,7.5,8,60,4,Normal Weight,120/80
+127,Male,38,Lawyer,7.3,8,60,5,Normal,130/85
+128,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+129,Male,38,Lawyer,7.3,8,60,5,Normal,130/85
+130,Male,38,Lawyer,7.3,8,60,5,Normal,130/85
+131,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+132,Male,38,Lawyer,7.3,8,60,5,Normal,130/85
+133,Male,38,Lawyer,7.3,8,60,5,Normal,130/85
+134,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+135,Male,38,Lawyer,7.3,8,60,5,Normal,130/85
+136,Male,38,Lawyer,7.3,8,60,5,Normal,130/85
+137,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+138,Male,38,Lawyer,7.1,8,60,5,Normal,130/85
+139,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+140,Male,38,Lawyer,7.1,8,60,5,Normal,130/85
+141,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+142,Male,38,Lawyer,7.1,8,60,5,Normal,130/85
+143,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+144,Female,38,Accountant,7.1,8,60,4,Normal,115/75
+145,Male,38,Lawyer,7.1,8,60,5,Normal,130/85
+146,Female,38,Lawyer,7.4,7,60,5,Obese,135/88
+147,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+148,Male,39,Engineer,6.5,5,40,7,Overweight,132/87
+149,Female,39,Lawyer,6.9,7,50,6,Normal Weight,128/85
+150,Female,39,Accountant,8.0,9,80,3,Normal Weight,115/78
+151,Female,39,Accountant,8.0,9,80,3,Normal Weight,115/78
+152,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+153,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+154,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+155,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+156,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+157,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+158,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+159,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+160,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+161,Male,39,Lawyer,7.2,8,60,5,Normal,130/85
+162,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77
+163,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77
+164,Male,40,Lawyer,7.9,8,90,5,Normal,130/85
+165,Male,40,Lawyer,7.9,8,90,5,Normal,130/85
+166,Male,41,Lawyer,7.6,8,90,5,Normal,130/85
+167,Male,41,Engineer,7.3,8,70,6,Normal Weight,121/79
+168,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82
+169,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82
+170,Male,41,Lawyer,7.7,8,90,5,Normal,130/85
+171,Male,41,Lawyer,7.7,8,90,5,Normal,130/85
+172,Male,41,Lawyer,7.7,8,90,5,Normal,130/85
+173,Male,41,Lawyer,7.7,8,90,5,Normal,130/85
+174,Male,41,Lawyer,7.7,8,90,5,Normal,130/85
+175,Male,41,Lawyer,7.6,8,90,5,Normal,130/85
+176,Male,41,Lawyer,7.6,8,90,5,Normal,130/85
+177,Male,41,Lawyer,7.6,8,90,5,Normal,130/85
+178,Male,42,Salesperson,6.5,6,45,7,Overweight,130/85
+179,Male,42,Lawyer,7.8,8,90,5,Normal,130/85
+180,Male,42,Lawyer,7.8,8,90,5,Normal,130/85
+181,Male,42,Lawyer,7.8,8,90,5,Normal,130/85
+182,Male,42,Lawyer,7.8,8,90,5,Normal,130/85
+183,Male,42,Lawyer,7.8,8,90,5,Normal,130/85
+184,Male,42,Lawyer,7.8,8,90,5,Normal,130/85
+185,Female,42,Teacher,6.8,6,45,7,Overweight,130/85
+186,Female,42,Teacher,6.8,6,45,7,Overweight,130/85
+187,Female,43,Teacher,6.7,7,45,4,Overweight,135/90
+188,Male,43,Salesperson,6.3,6,45,7,Overweight,130/85
+189,Female,43,Teacher,6.7,7,45,4,Overweight,135/90
+190,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+191,Female,43,Teacher,6.7,7,45,4,Overweight,135/90
+192,Male,43,Salesperson,6.4,6,45,7,Overweight,130/85
+193,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+194,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+195,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+196,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+197,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+198,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+199,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
+200,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85
